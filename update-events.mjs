@@ -59,7 +59,7 @@ async function fromRehber() {
       for (const e of page.items) {
         out.push(event({
           id: `er-${e.slug}`, date: e.date, time: e.time ?? "", title: e.title.trim(),
-          venue: e.venue ?? "", url: e.url, free: e.is_free === true, city,
+          venue: e.venue?.length > 3 ? e.venue : "", url: e.url, free: e.is_free === true, city,
         }));
       }
       offset = page.next_offset > offset ? page.next_offset : null;
@@ -69,64 +69,30 @@ async function fromRehber() {
   return out;
 }
 
-async function fromEtkinlikIo(previous) {
-  const links = new Map(); // adres -> ili (çevrim içi etkinlikler her ilde tekrar eder)
+/** Yalnızca resmi RSS okunur; etkinlik sayfaları GitHub sunucularından açılmıyor. RSS mekân bilgisi vermez. */
+async function fromEtkinlikIo() {
+  const found = new Map(); // adres -> etkinlik ve göründüğü il sayısı
   for (const [city, [, id]] of Object.entries(CITIES)) {
     const xml = await get(`https://etkinlik.io/rss/sorgu?sehirIds=${id}`);
     if (!xml.includes("<rss")) throw new Error("etkinlik.io: beklenmeyen yanıt");
     for (const [, item] of xml.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
-      const link = decode(item.match(/<link>([\s\S]*?)<\/link>/)?.[1] ?? "");
-      if (link.startsWith("https://etkinlik.io/etkinlik/") && !links.has(link)) links.set(link, city);
+      const tag = name => decode(item.match(new RegExp(`<${name}>([\\s\\S]*?)</${name}>`))?.[1] ?? "");
+      const url = tag("link");
+      const number = url.match(/^https:\/\/etkinlik\.io\/etkinlik\/(\d+)/)?.[1];
+      const start = new Date(tag("pubDate")); // bu RSS'te pubDate etkinliğin başlangıcıdır
+      if (!number || isNaN(start)) continue;
+      if (found.has(url)) { found.get(url).cities++; continue; }
+      const [date, time] = istanbul(start);
+      found.set(url, {
+        cities: 1,
+        event: event({ id: `io-${number}`, date, time: time === "00:00" ? "" : time, title: tag("title"), url, city }),
+      });
     }
     await sleep(200);
   }
-
-  const out = [];
-  let failed = 0;
-  const queue = [...links];
-  const worker = async () => {
-    for (let next; (next = queue.shift());) {
-      const [url, city] = next;
-      try {
-        const data = readEvent(await get(url));
-        if (data) out.push(toEvent(data, url, city));
-      } catch (e) {
-        failed++;
-        console.warn(`Atlandı: ${e.message}`);
-        out.push(...previous.filter(p => p.url === url));
-      }
-      await sleep(200);
-    }
-  };
-  await Promise.all([worker(), worker(), worker()]);
-  if (failed > links.size / 2) throw new Error(`etkinlik.io: ${failed}/${links.size} sayfa okunamadı`);
-  return out;
+  // Çevrim içi etkinlikler bütün illerin listesinde tekrar eder; gerçek etkinlikler tek ildedir.
+  return [...found.values()].filter(f => f.cities <= 2).map(f => f.event);
 }
-
-/** Sayfadaki schema.org verisi. Çevrim içi veya iptal edilmişse null. */
-function readEvent(html) {
-  for (const [, json] of html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/g)) {
-    let data;
-    try { data = JSON.parse(json); } catch { continue; }
-    if (!data.startDate) continue;
-    if (/Online/.test(data.eventAttendanceMode ?? "")) return null;
-    if (/Cancelled|Postponed/.test(data.eventStatus ?? "")) return null;
-    return data;
-  }
-  throw new Error("sayfada etkinlik verisi yok");
-}
-
-function toEvent(data, url, city) {
-  const [date, time] = istanbul(new Date(data.startDate));
-  const place = [data.location].flat()[0] ?? {};
-  const region = place.address?.addressRegion;
-  return event({
-    id: `io-${url.match(/etkinlik\/(\d+)/)[1]}`, date, time: time === "00:00" ? "" : time,
-    title: decode(data.name), venue: decode(place.name ?? ""), url,
-    free: data.isAccessibleForFree === true, city: region in CITIES ? region : city,
-  });
-}
-
 const words = s => s.replace(/^[^:]{3,14}: /, "").replace(/\([^)]*\)/g, " ")
   .toLocaleLowerCase("tr").replace(/ı/g, "i").normalize("NFD").replace(/\p{M}/gu, "")
   .split(/[^a-z0-9]+/).filter(w => w && !GENERIC.has(w));
@@ -145,7 +111,7 @@ export function same(a, b) {
 export function joinSessions(events) {
   const groups = new Map();
   for (const e of [...events].sort((a, b) => a.time.localeCompare(b.time) || a.id.localeCompare(b.id))) {
-    const key = [e.city, e.date, e.venue, words(e.title).join(" ")].join("|");
+    const key = [e.city, e.date, words(e.title).join(" ")].join("|");
     const g = groups.get(key);
     if (!g) groups.set(key, { ...e });
     else if (e.time && !times(g).includes(e.time)) g.time = [g.time, e.time].filter(Boolean).join(" / ");
@@ -179,7 +145,7 @@ async function main() {
 
   // Bir kaynak çökerse o kaynağın önceki etkinlikleri korunur; ikisi de çökerse dosyaya dokunulmaz.
   const sources = [["etkinlik.io", fromEtkinlikIo], ["etkinlikrehber.com", fromRehber]];
-  const results = await Promise.allSettled(sources.map(([, load]) => load(previous)));
+  const results = await Promise.allSettled(sources.map(([, load]) => load()));
   const lists = results.map((r, i) => {
     const host = sources[i][0];
     const ok = r.status === "fulfilled" && r.value.length > 0;
@@ -198,6 +164,7 @@ async function main() {
     const old = previous.find(p => p.id === e.id) ?? previous.find(p => same(p, e) && !used.has(p.id));
     if (old && !used.has(old.id)) e.id = old.id;
     used.add(e.id);
+    if (old) e.venue ||= old.venue; // RSS'te olmayan, daha önce bulunan mekân
   }
   events.sort((a, b) => a.date.localeCompare(b.date) || a.time.localeCompare(b.time) || a.id.localeCompare(b.id));
 
