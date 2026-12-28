@@ -1,0 +1,27 @@
+name: Etkinlikleri güncelle
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # her gün 06:17 (Türkiye saati); GitHub biraz geciktirebilir
+  workflow_dispatch: # Actions sekmesinden elle çalıştırmak için
+
+permissions:
+  contents: write
+
+concurrency: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - run: node update-events.mjs
+      - name: Değişiklik varsa kaydet
+        run: |
+          git add events.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Etkinlikler güncellendi"
+          git push
