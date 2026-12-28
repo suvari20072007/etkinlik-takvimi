@@ -1,0 +1,216 @@
+{
+ "note": "1-3 Ocak: katmer kahvaltısı ve Bakırcılar Çarşısı; kuru günde hayvanat bahçesi, soğuksa Bilim Merkezi.",
+ "noteUntil": "2027-01-03",
+ "events": [
+  {
+   "id": "maras-sirk-0109",
+   "date": "2027-01-09",
+   "time": "12:30 / 14:00",
+   "title": "Uluslararası Hologram Sirki",
+   "venue": "Mehmet Akif Ersoy Kültür Merkezi",
+   "price": "",
+   "url": "https://etkinlik.io/kahramanmaras",
+   "city": "Kahramanmaraş"
+  },
+  {
+   "id": "maras-sarikabadayi-0220",
+   "date": "2027-02-20",
+   "time": "21:00",
+   "title": "Soner Sarıkabadayı konseri",
+   "venue": "Mehmet Akif Ersoy Kültür Merkezi",
+   "price": "",
+   "url": "https://etkinlik.io/kahramanmaras",
+   "city": "Kahramanmaraş"
+  },
+  {
+   "id": "gbb-nizip-1229",
+   "date": "2026-12-29",
+   "time": "14:00 / 20:00",
+   "title": "GBB Şehir Tiyatrosu: Meraklısı İçin Öyle Bir Hikaye (ücret belirtilmemiş)",
+   "venue": "Nizip Kültür Merkezi",
+   "price": "",
+   "url": "https://www.gaziantepkultursanat.com/etkinlik-detay-gbb-sehir-tiyatrosu-meraklisi-icin-oyle-bir-hikaye-oyunu-gosterimi-1477",
+   "city": "Gaziantep"
+  },
+  {
+   "id": "karlar-0105",
+   "date": "2027-01-05",
+   "time": "18:00",
+   "title": "Karlar Ülkesi Yıldıztaşı Kolyesi (çocuk oyunu)",
+   "venue": "Şehitkamil Sahnesi",
+   "price": "280 ₺",
+   "url": "https://www.bubilet.com.tr/gaziantep/etiket/cocuk-aktiviteleri",
+   "city": "Gaziantep"
+  },
+  {
+   "id": "yuksel-0109",
+   "date": "2027-01-09",
+   "time": "21:00",
+   "title": "Levent Yüksel konseri",
+   "venue": "Jolly Joker",
+   "price": "3000 ₺'den",
+   "url": "https://biletinial.com/tr-tr/sehrineozel/gaziantep",
+   "city": "Gaziantep"
+  },
+  {
+   "id": "anadolu-0115",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "title": "Anadolu Ateşi",
+   "venue": "Şahinbey Kongre ve Sanat Merkezi",
+   "price": "2500 ₺'den",
+   "url": "https://biletinial.com/tr-tr/tiyatro/gaziantep",
+   "city": "Gaziantep"
+  },
+  {
+   "id": "cimri-0116",
+   "date": "2027-01-16",
+   "time": "",
+   "title": "Cimri (tiyatro)",
+   "venue": "Şahveli Salonu",
+   "price": "750 ₺'den",
+   "url": "https://biletinial.com/tr-tr/tiyatro/gaziantep",
+   "city": "Gaziantep"
+  },
+  {
+   "id": "illusionist-0117",
+   "date": "2027-01-17",
+   "time": "13:00 / 15:00",
+   "title": "The Illusionist, Enver Ertaş",
+   "venue": "Şehitkamil Sahnesi",
+   "price": "yaklaşık 461 ₺ (üye indirimi)",
+   "url": "https://www.bubilet.com.tr/gaziantep/etiket/cocuk-aktiviteleri",
+   "city": "Gaziantep"
+  },
+  {
+   "id": "aydin-0117",
+   "date": "2027-01-17",
+   "time": "",
+   "title": "Emre Aydın konseri",
+   "venue": "Şahinbey Kongre ve Sanat Merkezi",
+   "price": "",
+   "url": "https://etkinlikrehber.com/sehir/gaziantep/",
+   "city": "Gaziantep"
+  },
+  {
+   "id": "kukla-0123",
+   "date": "2027-01-23",
+   "time": "13:30 / 15:00",
+   "title": "Kukla Sirki",
+   "venue": "Şehitkamil Sanat Merkezi",
+   "price": "280 ₺",
+   "url": "https://www.bubilet.com.tr/gaziantep/etiket/cocuk-aktiviteleri",
+   "city": "Gaziantep"
+  },
+  {
+   "id": "arica-0129",
+   "date": "2027-01-29",
+   "time": "21:00",
+   "title": "Soner Arıca konseri",
+   "venue": "Jolly Joker",
+   "price": "",
+   "url": "https://www.ticketle.com.tr/gaziantep",
+   "city": "Gaziantep"
+  },
+  {
+   "id": "baba-0215",
+   "date": "2027-02-15",
+   "time": "20:00",
+   "title": "Baba, Haluk Bilginer (tiyatro)",
+   "venue": "Şahinbey Kongre ve Sanat Merkezi",
+   "price": "",
+   "url": "https://etkinlikrehber.com/sehir/gaziantep/",
+   "city": "Gaziantep"
+  },
+  {
+   "id": "adana-hurmuz-0103",
+   "date": "2027-01-03",
+   "time": "19:00",
+   "title": "7 Kocalı Hürmüz (tiyatro)",
+   "venue": "Adana Büyükşehir Tiyatro Salonu",
+   "price": "",
+   "url": "https://etkinlik.io/adana",
+   "city": "Adana"
+  },
+  {
+   "id": "adana-macbeth-0117",
+   "date": "2027-01-17",
+   "time": "",
+   "title": "Macbeth (tiyatro)",
+   "venue": "Adana Büyükşehir Tiyatro Salonu",
+   "price": "400 ₺'den",
+   "url": "https://biletinial.com/tr-tr/mekan/adana-buyuksehir-belediyesi-tiyatro-salonu",
+   "city": "Adana"
+  },
+  {
+   "id": "adiyaman-pinhani-0108",
+   "date": "2027-01-08",
+   "time": "20:30",
+   "title": "Pinhani akustik",
+   "venue": "TPAO Kültür Merkezi",
+   "price": "700 ₺",
+   "url": "https://www.bubilet.com.tr/adiyaman",
+   "city": "Adıyaman"
+  },
+  {
+   "id": "olaganustu-0111",
+   "date": "2027-01-11",
+   "time": "",
+   "title": "Olağanüstü Bir Gece (tiyatro)",
+   "venue": "Şehitkamil Sanat Merkezi",
+   "price": "900 ₺'den",
+   "url": "https://biletinial.com/tr-tr/tiyatro/gaziantep",
+   "city": "Gaziantep"
+  },
+  {
+   "id": "palto-0112",
+   "date": "2027-01-12",
+   "time": "",
+   "title": "Palto (tiyatro)",
+   "venue": "Şehitkamil Sanat Merkezi",
+   "price": "600 ₺'den",
+   "url": "https://biletinial.com/tr-tr/tiyatro/gaziantep",
+   "city": "Gaziantep"
+  },
+  {
+   "id": "algoz-0114",
+   "date": "2027-01-14",
+   "time": "",
+   "title": "Zafer Algöz – Loading",
+   "venue": "Şahinbey Kongre ve Sanat Merkezi",
+   "price": "1000 ₺'den",
+   "url": "https://biletinial.com/tr-tr/sehrineozel/gaziantep",
+   "city": "Gaziantep"
+  },
+  {
+   "id": "adana-idam-0111",
+   "date": "2027-01-11",
+   "time": "",
+   "title": "Bir İdam Mahkumunun Son Günü (tiyatro)",
+   "venue": "Adana Büyükşehir Tiyatro Salonu",
+   "price": "400 ₺'den",
+   "url": "https://biletinial.com/tr-tr/mekan/adana-buyuksehir-belediyesi-tiyatro-salonu",
+   "city": "Adana"
+  },
+  {
+   "id": "osmaniye-gece-0113",
+   "date": "2027-01-13",
+   "time": "20:00",
+   "title": "Olağanüstü Bir Gece (tiyatro)",
+   "venue": "Devlet Bahçeli Kültür Merkezi, Kadirli",
+   "price": "",
+   "url": "https://etkinlik.io/osmaniye/sahne-sanatlari",
+   "city": "Osmaniye"
+  },
+  {
+   "id": "adiyaman-asklar-0114",
+   "date": "2027-01-14",
+   "time": "20:00",
+   "title": "Hijyenik Aşklar (tiyatro)",
+   "venue": "TPAO Kültür Merkezi",
+   "price": "820 ₺'den",
+   "url": "https://biletinial.com/tr-tr/sehrineozel/adiyaman",
+   "city": "Adıyaman"
+  }
+ ]
+}
