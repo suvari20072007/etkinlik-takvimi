@@ -46,7 +46,7 @@ const decode = s => s
   .replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
   .replace(/&amp;/g, "&").trim();
 
-const event = o => ({ id: "", date: "", time: "", title: "", venue: "", price: "", url: "", free: false, city: "", ...o });
+const event = o => ({ id: "", date: "", time: "", title: "", venue: "", price: "", url: "", free: false, city: "", image: "", ...o });
 
 async function fromRehber() {
   const out = [];
@@ -83,9 +83,10 @@ async function fromEtkinlikIo() {
       if (!number || isNaN(start)) continue;
       if (found.has(url)) { found.get(url).cities++; continue; }
       const [date, time] = istanbul(start);
+      const image = decode(item.match(/<enclosure[^>]*\surl="(https:[^"]+)"/)?.[1] ?? "");
       found.set(url, {
         cities: 1,
-        event: event({ id: `io-${number}`, date, time: time === "00:00" ? "" : time, title: tag("title"), url, city }),
+        event: event({ id: `io-${number}`, date, time: time === "00:00" ? "" : time, title: tag("title"), url, city, image }),
       });
     }
     await sleep(200);
@@ -127,7 +128,7 @@ export function merge(sources) {
     for (const e of source) {
       const match = out.slice(0, existing).find(o => same(o, e));
       if (!match) { out.push(e); continue; }
-      for (const k of ["time", "venue", "price"]) match[k] ||= e[k];
+      for (const k of ["time", "venue", "price", "image"]) match[k] ||= e[k];
       match.free ||= e.free;
     }
   }
@@ -164,7 +165,10 @@ async function main() {
     const old = previous.find(p => p.id === e.id) ?? previous.find(p => same(p, e) && !used.has(p.id));
     if (old && !used.has(old.id)) e.id = old.id;
     used.add(e.id);
-    if (old) e.venue ||= old.venue; // RSS'te olmayan, daha önce bulunan mekân
+    if (old) { // RSS'te olmayan, daha önce bulunan bilgiler
+      e.venue ||= old.venue;
+      e.image ||= old.image ?? "";
+    }
   }
   events.sort((a, b) => a.date.localeCompare(b.date) || a.time.localeCompare(b.time) || a.id.localeCompare(b.id));
 
