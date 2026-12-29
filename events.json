@@ -1,5 +1,5 @@
 {
- "updated": "28/12/2026",
+ "updated": "29/12/2026",
  "note": "1-3 Ocak: katmer kahvaltısı ve Bakırcılar Çarşısı; kuru günde hayvanat bahçesi, soğuksa Bilim Merkezi.",
  "events": [
   {
@@ -85,6 +85,18 @@
    "free": false,
    "city": "Adana",
    "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/7-kocali-hurmuz-322516.avif"
+  },
+  {
+   "id": "io-329253",
+   "date": "2027-01-04",
+   "time": "19:00",
+   "title": "Sinegastro - Yemekli Sinema - Mutfağın Ritmi Bir Şefin Yolculuğu",
+   "venue": "",
+   "price": "",
+   "url": "https://etkinlik.io/etkinlik/329253/sinegastro-yemekli-sinema-mutfagin-ritmi-bir-sefin-yolculugu",
+   "free": false,
+   "city": "Gaziantep",
+   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/sinegastro-yemekli-sinema-mutfagin-ritmi-bir-sefin-yolculugu-329253.avif"
   },
   {
    "id": "io-322517",
@@ -217,6 +229,18 @@
    "free": false,
    "city": "Adana",
    "image": ""
+  },
+  {
+   "id": "io-329276",
+   "date": "2027-01-11",
+   "time": "19:00",
+   "title": "Sinegastro - Yemekli Sinema - Pazartesiye Lazanya ile Meydan Okuyan Kedi",
+   "venue": "",
+   "price": "",
+   "url": "https://etkinlik.io/etkinlik/329276/sinegastro-yemekli-sinema-pazartesiye-lazanya-ile-meydan-okuyan-kedi",
+   "free": false,
+   "city": "Gaziantep",
+   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/sinegastro-yemekli-sinema-pazartesiye-lazanya-ile-meydan-okuyan-kedi-329276.avif"
   },
   {
    "id": "io-324200",
@@ -495,6 +519,18 @@
    "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/10/emre-aydin-313902.png"
   },
   {
+   "id": "io-329296",
+   "date": "2027-01-17",
+   "time": "20:00",
+   "title": "Mustafa Sağır - Septik",
+   "venue": "",
+   "price": "",
+   "url": "https://etkinlik.io/etkinlik/329296/mustafa-sagir-septik",
+   "free": false,
+   "city": "Adana",
+   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/mustafa-sagir-septik-329296.avif"
+  },
+  {
    "id": "io-325394",
    "date": "2027-01-17",
    "time": "21:30",
@@ -517,6 +553,18 @@
    "free": false,
    "city": "Şanlıurfa",
    "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/kirmizi-baslikli-kiz-ve-yalanci-kurt-324995.avif"
+  },
+  {
+   "id": "io-329299",
+   "date": "2027-01-18",
+   "time": "19:00",
+   "title": "Sinegastro - Yemekli Sinema - Müziğin İzinde Meksika Sofrası",
+   "venue": "",
+   "price": "",
+   "url": "https://etkinlik.io/etkinlik/329299/sinegastro-yemekli-sinema-muzigin-izinde-meksika-sofrasi",
+   "free": false,
+   "city": "Gaziantep",
+   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/sinegastro-yemekli-sinema-muzigin-izinde-meksika-sofrasi-329299.avif"
   },
   {
    "id": "io-324996",
@@ -649,6 +697,30 @@
    "free": false,
    "city": "Gaziantep",
    "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/dj-ali-tas-ile-90lar-2000ler-pop-gecesi-323658.avif"
+  },
+  {
+   "id": "io-329342",
+   "date": "2027-01-30",
+   "time": "15:30",
+   "title": "Küçük Prens On Ice",
+   "venue": "",
+   "price": "",
+   "url": "https://etkinlik.io/etkinlik/329342/kucuk-prens-on-ice",
+   "free": false,
+   "city": "Gaziantep",
+   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/kucuk-prens-on-ice-329342.avif"
+  },
+  {
+   "id": "io-329346",
+   "date": "2027-01-30",
+   "time": "19:00",
+   "title": "Alice In Wonderland",
+   "venue": "",
+   "price": "",
+   "url": "https://etkinlik.io/etkinlik/329346/alice-in-wonderland",
+   "free": false,
+   "city": "Gaziantep",
+   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/alice-in-wonderland-329346.avif"
   },
   {
    "id": "io-324736",
