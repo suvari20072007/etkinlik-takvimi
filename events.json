@@ -1,31 +1,7 @@
 {
- "updated": "29/12/2026",
+ "updated": "30/12/2026",
  "note": "1-3 Ocak: katmer kahvaltısı ve Bakırcılar Çarşısı; kuru günde hayvanat bahçesi, soğuksa Bilim Merkezi.",
  "events": [
-  {
-   "id": "io-314395",
-   "date": "2026-12-29",
-   "time": "13:00",
-   "title": "Gingerbread Atölyesi",
-   "venue": "Musem Akademi - Millet Bahçesi",
-   "price": "",
-   "url": "https://etkinlik.io/etkinlik/314395/gingerbread-atolyesi",
-   "free": false,
-   "city": "Gaziantep",
-   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/10/gingerbread-atolyesi-314395.avif"
-  },
-  {
-   "id": "gbb-nizip-1229",
-   "date": "2026-12-29",
-   "time": "14:00 / 20:00",
-   "title": "GBB Şehir Tiyatrosu: Meraklısı İçin Öyle Bir Hikaye (ücret belirtilmemiş)",
-   "venue": "Nizip Kültür Merkezi",
-   "price": "",
-   "url": "https://www.gaziantepkultursanat.com/etkinlik-detay-gbb-sehir-tiyatrosu-meraklisi-icin-oyle-bir-hikaye-oyunu-gosterimi-1477",
-   "free": false,
-   "city": "Gaziantep",
-   "image": ""
-  },
   {
    "id": "io-325618",
    "date": "2026-12-31",
@@ -421,6 +397,18 @@
    "free": false,
    "city": "Adana",
    "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/lessio-aslar-325825.avif"
+  },
+  {
+   "id": "io-329937",
+   "date": "2027-01-16",
+   "time": "19:30",
+   "title": "Doğan Duru",
+   "venue": "Şehit Kamil Belediyesi Kültür ve Kongre Merkezi",
+   "price": "",
+   "url": "https://etkinlik.io/etkinlik/329937/dogan-duru",
+   "free": false,
+   "city": "Gaziantep",
+   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/dogan-duru-329937.avif"
   },
   {
    "id": "io-306618",
@@ -1191,6 +1179,30 @@
    "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/deha-bilimlier-326586.avif"
   },
   {
+   "id": "io-330349",
+   "date": "2027-04-12",
+   "time": "20:30",
+   "title": "Boşanma Teklifi",
+   "venue": "",
+   "price": "",
+   "url": "https://etkinlik.io/etkinlik/330349/bosanma-teklifi",
+   "free": false,
+   "city": "Hatay",
+   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/bosanma-teklifi-330349.jpg"
+  },
+  {
+   "id": "io-330350",
+   "date": "2027-04-13",
+   "time": "20:30",
+   "title": "Boşanma Teklifi",
+   "venue": "",
+   "price": "",
+   "url": "https://etkinlik.io/etkinlik/330350/bosanma-teklifi",
+   "free": false,
+   "city": "Osmaniye",
+   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/bosanma-teklifi-330350.jpg"
+  },
+  {
    "id": "io-325891",
    "date": "2027-04-16",
    "time": "20:00",
@@ -1203,6 +1215,18 @@
    "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/bagjan-oktyabr-soul-therapy-325891.avif"
   },
   {
+   "id": "io-330351",
+   "date": "2027-04-16",
+   "time": "20:00",
+   "title": "Boşanma Teklifi",
+   "venue": "",
+   "price": "",
+   "url": "https://etkinlik.io/etkinlik/330351/bosanma-teklifi",
+   "free": false,
+   "city": "Hatay",
+   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/bosanma-teklifi-330351.jpg"
+  },
+  {
    "id": "io-326393",
    "date": "2027-04-17",
    "time": "20:00",
@@ -1213,6 +1237,18 @@
    "free": false,
    "city": "Gaziantep",
    "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/bagjan-oktyabr-soul-therapy-326393.avif"
+  },
+  {
+   "id": "io-330354",
+   "date": "2027-04-18",
+   "time": "20:00",
+   "title": "Redd",
+   "venue": "",
+   "price": "",
+   "url": "https://etkinlik.io/etkinlik/330354/redd",
+   "free": false,
+   "city": "Adana",
+   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/redd-330354.jpg"
   },
   {
    "id": "io-327823",
@@ -1239,6 +1275,18 @@
    "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/baturay-ozdemir-maskara-327824.avif"
   },
   {
+   "id": "io-330357",
+   "date": "2027-04-25",
+   "time": "20:00",
+   "title": "Seninle Evlenir Miyim?",
+   "venue": "",
+   "price": "",
+   "url": "https://etkinlik.io/etkinlik/330357/seninle-evlenir-miyim",
+   "free": false,
+   "city": "Osmaniye",
+   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/seninle-evlenir-miyim-330357.jpg"
+  },
+  {
    "id": "io-329128",
    "date": "2027-04-26",
    "time": "20:00",
@@ -1249,6 +1297,30 @@
    "free": false,
    "city": "Şanlıurfa",
    "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/davetli-misafir-329128.avif"
+  },
+  {
+   "id": "io-330358",
+   "date": "2027-04-26",
+   "time": "20:30",
+   "title": "Seninle Evlenir Miyim?",
+   "venue": "",
+   "price": "",
+   "url": "https://etkinlik.io/etkinlik/330358/seninle-evlenir-miyim",
+   "free": false,
+   "city": "Hatay",
+   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/seninle-evlenir-miyim-330358.jpg"
+  },
+  {
+   "id": "io-330360",
+   "date": "2027-04-28",
+   "time": "20:00",
+   "title": "Seninle Evlenir Miyim?",
+   "venue": "",
+   "price": "",
+   "url": "https://etkinlik.io/etkinlik/330360/seninle-evlenir-miyim",
+   "free": false,
+   "city": "Hatay",
+   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/seninle-evlenir-miyim-330360.jpg"
   },
   {
    "id": "er-hayrettin-ile-kaos-night-gaziantep-2027-05-01",
