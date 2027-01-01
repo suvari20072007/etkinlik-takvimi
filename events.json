@@ -1,55 +1,7 @@
 {
- "updated": "31/12/2026",
+ "updated": "01/01/2027",
  "note": "1-3 Ocak: katmer kahvaltısı ve Bakırcılar Çarşısı; kuru günde hayvanat bahçesi, soğuksa Bilim Merkezi.",
  "events": [
-  {
-   "id": "io-325618",
-   "date": "2026-12-31",
-   "time": "11:00",
-   "title": "Yılbaşı Sofrası Workshopu",
-   "venue": "Gaziantep Gastronomi Akademisi",
-   "price": "",
-   "url": "https://etkinlik.io/etkinlik/325618/yilbasi-sofrasi-workshopu",
-   "free": false,
-   "city": "Gaziantep",
-   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/yilbasi-sofrasi-workshopu-325618.avif"
-  },
-  {
-   "id": "io-325619",
-   "date": "2026-12-31",
-   "time": "11:00",
-   "title": "Bûche De Noël - Kestaneli ve Çikolatalı Kütük Pasta Atölyesi",
-   "venue": "Gaziantep Gastronomi Akademisi",
-   "price": "",
-   "url": "https://etkinlik.io/etkinlik/325619/buche-de-noel-kestaneli-ve-cikolatali-kutuk-pasta-atolyesi",
-   "free": false,
-   "city": "Gaziantep",
-   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/buche-de-noel-kestaneli-ve-cikolatali-kutuk-pasta-atolyesi-325619.avif"
-  },
-  {
-   "id": "io-318952",
-   "date": "2026-12-31",
-   "time": "20:00",
-   "title": "Ayçin Asan Yılbaşı Özel - After Party Equry 90'lar Türkçe Pop Gecesi",
-   "venue": "Jolly Joker Gaziantep",
-   "price": "",
-   "url": "https://etkinlik.io/etkinlik/318952/aycin-asan-yilbasi-ozel-after-party-equry-90lar-turkce-pop-gecesi",
-   "free": false,
-   "city": "Gaziantep",
-   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/11/aycin-asan-yilbasi-ozel-after-party-equry-90lar-turkce-pop-gecesi-318952.avif"
-  },
-  {
-   "id": "io-314795",
-   "date": "2026-12-31",
-   "time": "23:59",
-   "title": "Equry 90'lar Türkçe Pop Gecesi Yılbaşı Özel",
-   "venue": "Jolly Joker Gaziantep",
-   "price": "",
-   "url": "https://etkinlik.io/etkinlik/314795/equry-90lar-turkce-pop-gecesi-yilbasi-ozel",
-   "free": false,
-   "city": "Gaziantep",
-   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/10/equry-90lar-turkce-pop-gecesi-yilbasi-ozel-314795.avif"
-  },
   {
    "id": "io-322516",
    "date": "2027-01-03",
@@ -1107,6 +1059,18 @@
    "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/jurnal-324264.avif"
   },
   {
+   "id": "io-330572",
+   "date": "2027-03-26",
+   "time": "20:30",
+   "title": "Davetli Misafir",
+   "venue": "",
+   "price": "",
+   "url": "https://etkinlik.io/etkinlik/330572/davetli-misafir",
+   "free": false,
+   "city": "Hatay",
+   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/davetli-misafir-330572.avif"
+  },
+  {
    "id": "io-326376",
    "date": "2027-03-26",
    "time": "21:00",
@@ -1239,6 +1203,18 @@
    "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/bagjan-oktyabr-soul-therapy-326393.avif"
   },
   {
+   "id": "io-330576",
+   "date": "2027-04-17",
+   "time": "20:30",
+   "title": "Doğu Ekspresinde Cinayet",
+   "venue": "",
+   "price": "",
+   "url": "https://etkinlik.io/etkinlik/330576/dogu-ekspresinde-cinayet",
+   "free": false,
+   "city": "Adana",
+   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/dogu-ekspresinde-cinayet-330576.avif"
+  },
+  {
    "id": "io-330354",
    "date": "2027-04-18",
    "time": "20:00",
@@ -1321,6 +1297,18 @@
    "free": false,
    "city": "Hatay",
    "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/12/seninle-evlenir-miyim-330360.jpg"
+  },
+  {
+   "id": "io-282095",
+   "date": "2027-04-30",
+   "time": "21:00",
+   "title": "Hayrettin ile Kaos Night",
+   "venue": "",
+   "price": "",
+   "url": "https://etkinlik.io/etkinlik/282095/hayrettin-ile-kaos-night",
+   "free": false,
+   "city": "Şanlıurfa",
+   "image": "https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2026/4/hayrettin-ile-kaos-night-282095.avif"
   },
   {
    "id": "er-hayrettin-ile-kaos-night-gaziantep-2027-05-01",
